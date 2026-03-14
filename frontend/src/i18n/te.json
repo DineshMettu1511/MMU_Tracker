@@ -1,0 +1,23 @@
+{
+  "appName": "ఎంఎంయూ ట్రాకింగ్",
+  "dashboard": "డాష్‌బోర్డ్",
+  "patients": "రోగులు",
+  "visits": "సందర్శనలు",
+  "inventory": "ఔషధాలు",
+  "units": "యూనిట్లు",
+  "map": "మ్యాప్",
+  "login": "లాగిన్",
+  "logout": "లాగౌట్",
+  "email": "ఇమెయిల్",
+  "password": "పాస్‌వర్డ్",
+  "patientRegistration": "రోగి నమోదు",
+  "village": "గ్రామం",
+  "diagnosis": "నిర్ధారణ",
+  "treatment": "చికిత్స",
+  "submit": "సమర్పించండి",
+  "syncNow": "ఇప్పుడే సమకాలీకరించండి",
+  "offline": "ఆఫ్లైన్",
+  "online": "ఆన్‌లైన్",
+  "pendingQueue": "పెండింగ్ క్యూ",
+  "language": "భాష"
+}

@@ -1,0 +1,23 @@
+{
+  "appName": "এমএমইউ ট্র্যাকিং",
+  "dashboard": "ড্যাশবোর্ড",
+  "patients": "রোগী",
+  "visits": "পরিদর্শন",
+  "inventory": "ওষুধ",
+  "units": "ইউনিট",
+  "map": "মানচিত্র",
+  "login": "লগইন",
+  "logout": "লগআউট",
+  "email": "ইমেল",
+  "password": "পাসওয়ার্ড",
+  "patientRegistration": "রোগী নিবন্ধন",
+  "village": "গ্রাম",
+  "diagnosis": "রোগ নির্ণয়",
+  "treatment": "চিকিৎসা",
+  "submit": "জমা দিন",
+  "syncNow": "এখন সিঙ্ক করুন",
+  "offline": "অফলাইন",
+  "online": "অনলাইন",
+  "pendingQueue": "অমীমাংসিত কিউ",
+  "language": "ভাষা"
+}

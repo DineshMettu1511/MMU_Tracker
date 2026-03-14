@@ -1,0 +1,23 @@
+{
+  "appName": "एमएमयू ट्रॅकिंग",
+  "dashboard": "डॅशबोर्ड",
+  "patients": "रुग्ण",
+  "visits": "भेटी",
+  "inventory": "औषधे",
+  "units": "युनिट्स",
+  "map": "नकाशा",
+  "login": "लॉगिन",
+  "logout": "लॉगआउट",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+  "patientRegistration": "रुग्ण नोंदणी",
+  "village": "गाव",
+  "diagnosis": "निदान",
+  "treatment": "उपचार",
+  "submit": "सबमिट",
+  "syncNow": "आता सिंक करा",
+  "offline": "ऑफलाइन",
+  "online": "ऑनलाइन",
+  "pendingQueue": "प्रलंबित रांग",
+  "language": "भाषा"
+}

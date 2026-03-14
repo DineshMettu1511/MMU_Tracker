@@ -1,0 +1,8 @@
+{
+  "ignore": [
+    "*.log",
+    "logs/*",
+    "seed*.js"
+  ],
+  "delay": "1000"
+}
